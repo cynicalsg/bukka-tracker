@@ -1,7 +1,7 @@
 {
  "month": "2026-10",
  "method": "headlines",
- "generated": "2026-11-26T12:31:10Z",
+ "generated": "2026-12-04T04:21:18Z",
  "news_window": [
   "2026-09-01",
   "2026-12-01"
@@ -24,15 +24,15 @@
      "date": "2026-11-10"
     },
     {
-     "title": "野菜価格高騰の理由 長雨影響でキャベツ大量破棄に “物価の優等生”キノコにも異変",
-     "source": "テレ朝NEWS",
-     "url": "https://news.tv-asahi.co.jp/news_economy/articles/900203614.html",
-     "date": "2026-11-06"
-    },
-    {
      "title": "キャベツ・白菜・レタスがついに値下がり 野菜の価格高騰は落ち着くか（テレビ愛知）",
      "source": "Yahoo!ニュース",
      "url": "https://news.yahoo.co.jp/articles/9920dc156f2b5c839ae79108ac2fb22d41aedfe5",
+     "date": "2026-11-06"
+    },
+    {
+     "title": "野菜価格高騰の理由 長雨影響でキャベツ大量破棄に “物価の優等生”キノコにも異変",
+     "source": "テレ朝NEWS",
+     "url": "https://news.tv-asahi.co.jp/news_economy/articles/900203614.html",
      "date": "2026-11-06"
     }
    ],
@@ -50,6 +50,12 @@
    "mom": 17.3,
    "yoy": null,
    "headlines": [
+    {
+     "title": "【業務スーパー】138円の「サバ缶」が優秀！約5分で《サバ缶と塩昆布のやみつきたたききゅうり》（みみこ） - エキスパート",
+     "source": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/expert/articles/e35c76649c88e3a5305f5759c9ed36950e9beb59",
+     "date": "2026-09-26"
+    },
     {
      "title": "「トマト」「きゅうり」の高値続く 平年比3割高・2割高に 農水省「価格下がるか見通せず」",
      "source": "FNNプライムオンライン",
@@ -72,28 +78,28 @@
    "yoy": null,
    "headlines": [
     {
+     "title": "カゴメが４０９品目値上げへ、「トマトケチャップ」は３年ぶり…「トマトジュース」「野菜生活１００」も（読売新聞オンライン）",
+     "source": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/articles/580f019aa4025d81664f133fea80c09eee3eb4a8",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "カゴメ、トマトケチャップ値上げ（時事通信）",
+     "source": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/articles/aa1bb56ab17e56ec76b7d0cb8e4b879d2ab26d7a",
+     "date": "2026-11-24"
+    },
+    {
+     "title": "トマト軟調で３割安 気温低下で需要下火 中旬まで弱含み",
+     "source": "日本農業新聞",
+     "url": "https://www.agrinews.co.jp/economy/index/417794",
+     "date": "2026-11-10"
+    },
+    {
      "title": "トマト１割安 入荷不安定見越し売り込み消極的",
      "source": "日本農業新聞",
      "url": "https://www.agrinews.co.jp/economy/index/410809",
      "date": "2026-10-06"
-    },
-    {
-     "title": "レタス２４％上昇、トマトは１０００円強に 野菜小売価格",
-     "source": "日本農業新聞",
-     "url": "https://www.agrinews.co.jp/economy/index/409573",
-     "date": "2026-09-30"
-    },
-    {
-     "title": "長引く雨による記録的な日照不足で苗が植えられない… レタスが2倍、トマトは3倍と野菜の価格高騰も（2026年9月17日掲載）",
-     "source": "日テレNEWS NNN",
-     "url": "https://news.ntv.co.jp/n/ctv/category/society/ct890bfe30139c43e2be3c355f2bd73ebf",
-     "date": "2026-09-17"
-    },
-    {
-     "title": "「あれ？もしかしてお買い得？」暖冬でトマトが安い！1個30円ほどのスーパーも あなたはトマトで何を作る？【今が狙い目】",
-     "source": "au Webポータル",
-     "url": "https://article.auone.jp/d525b466-f764-4061-8c5d-7e4d7fa24acb",
-     "date": "2026-11-18"
     }
    ],
    "official": [
@@ -144,15 +150,15 @@
    "yoy": -16.8,
    "headlines": [
     {
-     "title": "リンゴ価格、前年比3～4割減 主力「サンふじ」値下がりに農家悲鳴",
-     "source": "河北新報オンライン",
-     "url": "https://kahoku.news/articles/JY731ROBVJKHN.html",
-     "date": "2026-11-21"
+     "title": "リンゴ価格、前年比3～4割減 主力「サンふじ」値下がりに農家悲鳴 (河北新報)",
+     "source": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/articles/264ee4200a85713fd390a3c262b2f005099fe06b/images/000",
+     "date": "2026-11-23"
     },
     {
      "title": "「非常に美味しく仕上がっていました」青森県産リンゴの主力「ふじ」の入荷が盛んに行われ市場活況 1箱20kgの「ふじ」が高値1万2960円 「サンふじ」は高値1万800円とまずまずの価格で取り引き進む",
      "source": "TBS NEWS DIG",
-     "url": "https://newsdig.tbs.co.jp/articles/-/3056847",
+     "url": "https://newsdig.tbs.co.jp/articles/atv/3056847?display=1",
      "date": "2026-11-02"
     },
     {
@@ -219,22 +225,22 @@
      "date": "2026-11-17"
     },
     {
-     "title": "トップバリュベストプライス 緑茶飲料４品目を値下げ 輸入洋菓子５品目を新発売",
+     "title": "緑茶4品を12月値下げ、イオン約1万店で価格見直し",
+     "source": "DXマガジン",
+     "url": "https://dxmagazine.jp/sn/sotokoto-wave-20-02/",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "イオンnews｜トップバリュベストプライス緑茶飲料４品目10～20円値下げ",
+     "source": "流通スーパーニュース",
+     "url": "https://news.shoninsha.co.jp/merchandising/323862",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "トップバリュベストプライス 緑茶飲料４品目を値下げ 輸入洋菓子５品目を新発売 | イオン株式会社のプレスリリース",
      "source": "PR TIMES",
      "url": "https://prtimes.jp/main/html/rd/p/000006194.000007505.html",
      "date": "2026-11-10"
-    },
-    {
-     "title": "緑茶飲料に逆風、麦茶やコーン茶が存在感 世界的な抹茶人気で茶葉価格も上昇",
-     "source": "食品産業新聞社ニュースWEB",
-     "url": "https://www.ssnp.co.jp/beverage/710672/",
-     "date": "2026-11-08"
-    },
-    {
-     "title": "マヨネーズ20～30円値上げ 抹茶ブームで緑茶飲料も…11月から1469品目値上げ 前年の約10倍",
-     "source": "Yahoo!ニュース",
-     "url": "https://news.yahoo.co.jp/articles/e13e1eff5e0d43725b97244bc600c1cdc3afab81",
-     "date": "2026-10-29"
     }
    ],
    "official": [],
@@ -246,28 +252,28 @@
    "yoy": -27.1,
    "headlines": [
     {
-     "title": "コメ価格が下落…JA福井県は農家への「追加払い」なし 集荷時の前払い金も大幅減額で農家は苦境続く",
-     "source": "福井テレビ",
-     "url": "https://www.fukui-tv.co.jp/?fukui_news=%E3%82%B3%E3%83%A1%E4%BE%A1%E6%A0%BC%E3%81%8C%E4%B8%8B%E8%90%BDja%E7%A6%8F%E4%BA%95%E7%9C%8C%E3%81%AF%E8%BE%B2%E5%AE%B6%E3%81%B8%E3%81%AE%E3%80%8C%E8%BF%BD%E5%8A%A0%E6%89%95%E3%81%84%E3%80%8D",
+     "title": "コメ価格4割下落で売れ行き倍増 農家には打撃、商談会では慎重に交渉（テレビ朝日系（ANN））",
+     "source": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/articles/172377f1a1ff524cc2e416608d4c5f20122af08e",
+     "date": "2026-11-28"
+    },
+    {
+     "title": "【図解】コメ価格5キロ2743円＝2週ぶり下落―農水省（時事通信）",
+     "source": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/articles/2b71c42df9dd47a7a0055e4679db7ff933c03971",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "コメ価格が下落…JA福井県は農家への「追加払い」なし 集荷時の前払い金も大幅減額で農家は苦境続く (福井テレビ)",
+     "source": "Yahoo!ニュース",
+     "url": "https://news.yahoo.co.jp/articles/21663ccd7d7a3c3d8be95986639065f0088d9b15/images/000",
      "date": "2026-11-25"
     },
     {
-     "title": "【図解】コメ価格、2週ぶり上昇＝5キロ2773円―農水省（時事通信）",
-     "source": "Yahoo!ニュース",
-     "url": "https://news.yahoo.co.jp/articles/8fe6b19b3028cf47f90bfe45084db6f03386012f",
-     "date": "2026-11-20"
-    },
-    {
-     "title": "コメ値下がる一方、もち高騰 「もち米を作る農家が少ない」原因は“令和のコメ騒動” 正月への影響懸念",
-     "source": "Yahoo!ニュース",
-     "url": "https://news.yahoo.co.jp/articles/881a7a8f67d005aa56f38059b4903ebc9d17f329",
-     "date": "2026-11-20"
-    },
-    {
-     "title": "コメ価格10週連続3000円下回る 2週ぶり値上がり 2773円/5kg",
-     "source": "khb東日本放送",
-     "url": "https://www.khb-tv.co.jp/news/17068946",
-     "date": "2026-11-20"
+     "title": "価格転嫁「第二波」に警戒 コメ価格下落も…飲食料品の値上げ続く",
+     "source": "TBS NEWS DIG",
+     "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3083713",
+     "date": "2026-11-21"
     }
    ],
    "official": [],
