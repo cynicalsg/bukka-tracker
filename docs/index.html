@@ -67,7 +67,7 @@
   button { font: inherit; color: var(--text); background: var(--card); border: 1px solid var(--line);
            border-radius: 8px; padding: 6px 12px; cursor: pointer; }
   button[aria-pressed="true"] { border-color: var(--nagoya); color: var(--nagoya); font-weight: 600; }
-  .legend { display: flex; gap: 16px; margin: 20px 0 8px; color: var(--muted); font-size: .9rem; }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 20px 0 8px; color: var(--muted); font-size: .9rem; }
   .swatch { display: inline-block; width: 12px; height: 3px; vertical-align: middle; margin-right: 6px; }
   .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
@@ -106,14 +106,14 @@
   .stepper output { min-width: 1.5em; text-align: center; font-weight: 600; font-variant-numeric: tabular-nums; }
   .ed-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 4px 32px; }
   .ed-cat { grid-column: 1 / -1; margin: 14px 0 2px; font-size: .9rem; color: var(--muted); font-weight: 600; }
-  .ed-row { display: grid; grid-template-columns: minmax(0, 1fr) 72px 44px 58px; gap: 6px; align-items: center;
+  .ed-row { display: grid; grid-template-columns: minmax(0, 1fr) 72px 56px 58px; gap: 6px; align-items: center;
             padding: 4px 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
   .ed-row label { display: flex; gap: 8px; align-items: center; min-width: 0; }
   .ed-row label span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .ed-row input[type=number] { width: 100%; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line);
                                border-radius: 6px; padding: 3px 6px; text-align: right; }
   .ed-row input[type=number]:disabled { opacity: .4; }
-  .ed-row .u { color: var(--muted); font-size: .8rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .ed-row .u { color: var(--muted); font-size: .8rem; line-height: 1.2; overflow-wrap: anywhere; }
   .ed-row .c { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
   /* seasonal strip on item cards */
   .season { margin-top: 8px; }
@@ -666,9 +666,15 @@ function renderEditor() {
         <input type="number" min="0" step="${spec.step}" value="${fmtQty(amount)}" ${on ? "" : "disabled"} aria-label="${esc(i["name_" + lang])}">
         <span class="u">${esc(spec["input_" + lang])}</span>
         <span class="c">${on ? costOf(i, amount) : ""}</span></div>`;
-    }).join("")).join("")}</div>`;
+    }).join("")).join("")}</div>
+    <div class="editor-actions" style="justify-content:flex-end;margin-top:12px"><button class="btn-sm" id="ed-close-end">${t.close}</button></div>`;
 
   ed.querySelector("#ed-close").onclick = () => toggleEditor(false);
+  // The list is long on a phone, so there's a second Close at the bottom; it brings the basket back into view
+  ed.querySelector("#ed-close-end").onclick = () => {
+    toggleEditor(false);
+    document.getElementById("basket-slot")?.scrollIntoView({ block: "start" });
+  };
   ed.querySelector("#ed-reset").onclick = () => { myBasket = defaultBasket(); basketChanged(true); };
   ed.querySelector("#ed-share").onclick = async e => {
     const btn = e.currentTarget;  // currentTarget is cleared once the handler awaits
@@ -1260,6 +1266,13 @@ Promise.all([load("data/prices.json"), load("basket.json"), load("data/cpi.json"
     if (data && want && want !== DEFAULT_CITY.id && cityIndex?.cities?.some(c => c.id === want)) await selectCity(want, { remember: false });
     else render();
     if (/[#&]check\b/.test(location.hash)) toggleChecker(true);  // bookmarkable: .../#check
+    // Section links (…/#wages, #cat-veg): the sections only exist once rendered, so the browser's own jump on load misses them
+    let section = location.hash.slice(1).split("&")[0];
+    try { section = decodeURIComponent(section); } catch {}
+    if (section && section !== "check" && !section.startsWith("b=")) {
+      const el = document.getElementById(section);
+      if (el) requestAnimationFrame(() => el.scrollIntoView({ block: "start" }));
+    }
   });
 </script>
 </body>
