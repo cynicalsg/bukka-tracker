@@ -596,5 +596,16 @@
 "tomato": 1.0,
 "potato": 0,
 "onion": -2
+},
+"2027-01": {
+"daikon": -2,
+"carrot": 1.0,
+"cabbage": -2,
+"spinach": 0,
+"negi": 0,
+"cucumber": 1.5,
+"tomato": 1.0,
+"potato": -2,
+"onion": -2
 }
 }
