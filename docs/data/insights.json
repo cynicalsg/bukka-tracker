@@ -15,30 +15,34 @@
      "title": "クリスマスを控えて「イチゴ」の価格上昇 旬の市田柿は物量が増えて仕入れ価格はダウン (テレビ愛知)",
      "source": "Yahoo!ニュース",
      "url": "https://news.yahoo.co.jp/articles/c00fdb5c53a98bc91be39d8d23aa3944a825a267/images/001",
-     "date": "2026-12-16"
+     "date": "2026-12-16",
+     "title_en": "Strawberry prices rise ahead of Christmas; in-season Ichida-gaki persimmons arrive in larger volume and purchase prices fall (TV Aichi)"
     },
     {
      "title": "柿が豊作「今年は大当たり」 甘くて値ごろ2割安で巨大化 天日で干し柿「甘さが凝縮」",
      "source": "テレ朝NEWS",
      "url": "https://news.tv-asahi.co.jp/news_economy/articles/900205250.html",
-     "date": "2026-11-26"
+     "date": "2026-11-26",
+     "title_en": "Bumper persimmon crop, 'a big hit this year': sweet, affordable, 20% cheaper and extra large; sun-dried into hoshigaki with 'concentrated sweetness'"
     },
     {
      "title": "甘柿の王様“岐阜県産の富有柿”が初入荷 1個194円で販売 宮崎県産のキンカンも初入荷（テレビ愛知）",
      "source": "Yahoo!ニュース",
      "url": "https://news.yahoo.co.jp/articles/96c42de41c89277cbb98f6ad5c9d8d1259065892",
-     "date": "2026-11-11"
+     "date": "2026-11-11",
+     "title_en": "Gifu's Fuyu persimmons, 'king of sweet persimmons', arrive for the first time this season at ¥194 each; Miyazaki kumquats also arrive (TV Aichi)"
     },
     {
      "title": "出荷量増でシャインマスカット80円 刀根柿は10円値下がり 早生ミカンは産地切り替えで減り値上がり",
      "source": "愛知のニュース",
      "url": "https://news.tv-aichi.co.jp/single.php?id=10388",
-     "date": "2026-10-14"
+     "date": "2026-10-14",
+     "title_en": "Shine Muscat ¥80 cheaper as shipments grow, Tone persimmons down ¥10, early mandarins up as growing areas switch and supply falls"
     }
    ],
    "official": [],
-   "summary_ja": null,
-   "summary_en": null
+   "summary_ja": "名古屋では11月に岐阜県産の富有柿が入荷し始め、カメムシの被害で傷のない果実の出荷が少なく、やや高めの価格と報じられています[3]。一方、今年の柿は豊作で2割ほど安いとの報道もあります[2]。",
+   "summary_en": "Reports say Gifu's Fuyu persimmons began arriving in Nagoya in November at slightly high prices, as stink bug damage left fewer unblemished fruit to ship [3]. Other reports, though, describe a bumper persimmon crop about 20% cheaper [2]."
   },
   "electricity": {
    "mom": 17.6,
@@ -48,30 +52,34 @@
      "title": "【11月の消費者物価指数】電気代は前年同月比10.2％、都市ガス代は11.7％上昇。1年前の1万円なら1170円増（LIMO）",
      "source": "Yahoo!ニュース",
      "url": "https://news.yahoo.co.jp/articles/15c393f1f2e871cb55c5024b11e56a2320447e77",
-     "date": "2026-12-26"
+     "date": "2026-12-26",
+     "title_en": "[November CPI] Electricity up 10.2% year on year and city gas up 11.7%: ¥10,000 a year ago is now ¥1,170 more (LIMO)"
     },
     {
      "title": "【電気代が前月比16.8％上昇】新潟市の11月消費者物価指数は0.7％上昇",
      "source": "にいがた経済新聞",
      "url": "https://www.niikei.jp/2088520/",
-     "date": "2026-12-25"
+     "date": "2026-12-25",
+     "title_en": "[Electricity up 16.8% from the previous month] Niigata City's November CPI rises 0.7%"
     },
     {
      "title": "１月電気代、全社値下がり 都市ガスも、家計支援増",
      "source": "中日新聞Web",
      "url": "https://www.chunichi.co.jp/article/1358352?rct=economics",
-     "date": "2026-12-25"
+     "date": "2026-12-25",
+     "title_en": "January electricity bills fall at every company, city gas too, as household support increases"
     },
     {
      "title": "１月電気代全社値下がり｜四国新聞WEB朝刊",
      "source": "四国新聞",
      "url": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026122600000005200",
-     "date": "2026-12-25"
+     "date": "2026-12-25",
+     "title_en": "January electricity bills fall at every company"
     }
    ],
    "official": [],
-   "summary_ja": null,
-   "summary_en": null
+   "summary_ja": "電気・ガス料金の負担軽減策が終わった影響で、11月の電気代は前月から大きく上がったと報じられています[1][2]。12月使用分から支援が増え、1月の電気代は全社で下がるとも伝えられています[3][4]。",
+   "summary_en": "Reports point to the end of government support for electricity and gas bills, which pushed November electricity costs up sharply from October [1][2]. Support increases again from December usage, and January bills are reported to fall at every utility [3][4]."
   },
   "greentea": {
    "mom": 16.1,
@@ -81,30 +89,36 @@
      "title": "【イオン】トップバリュ緑茶4品目を12月2日から値下げ！525mlは本体58円、2Lは本体118円に",
      "source": "DXマガジン",
      "url": "https://dxmagazine.jp/news/2664ko51-3/",
-     "date": "2026-11-17"
+     "date": "2026-11-17",
+     "title_en": "[AEON] Topvalu cuts prices of four green tea items from Dec 2: ¥58 for 525 ml and ¥118 for 2 L before tax"
     },
     {
      "title": "イオンnews｜トップバリュベストプライス緑茶飲料４品目10～20円値下げ",
      "source": "流通スーパーニュース",
      "url": "https://news.shoninsha.co.jp/merchandising/323862",
-     "date": "2026-11-12"
+     "date": "2026-11-12",
+     "title_en": "AEON news: Topvalu Best Price cuts four green tea drinks by ¥10–20"
     },
     {
      "title": "トップバリュベストプライス 緑茶飲料４品目を値下げ 輸入洋菓子５品目を新発売",
      "source": "PR TIMES",
      "url": "https://prtimes.com/main/html/rd/p/000006194.000007505.html",
-     "date": "2026-11-10"
+     "date": "2026-11-10",
+     "title_en": "Topvalu Best Price cuts prices of four green tea drinks and launches five imported sweets",
+     "hide": true
     },
     {
      "title": "お茶やコーヒーの値上がりが続くなか、ハーブティーの開発を請け負う専門会社を設立 | 株式会社KUBIKIのプレスリリース",
      "source": "PR TIMES",
      "url": "https://prtimes.com/main/html/rd/p/000000001.000193441.html",
-     "date": "2026-11-10"
+     "date": "2026-11-10",
+     "title_en": "As tea and coffee prices keep rising, a company is set up to develop herbal teas on commission (KUBIKI press release)",
+     "hide": true
     }
    ],
    "official": [],
-   "summary_ja": null,
-   "summary_en": null
+   "summary_ja": "見出しはイオンがトップバリュの緑茶飲料を12月から値下げすることを伝えるもので[1][2]、値上がりとは逆の動きです。11月の値上がりの理由は書かれていません。",
+   "summary_en": "The headlines report AEON cutting prices of its Topvalu green tea drinks from December [1][2], the opposite direction. They don't explain the November rise."
   },
   "cabbage": {
    "mom": -44.4,
@@ -114,25 +128,29 @@
      "title": "葉物野菜の価格が二極化 レタスとキャベツは値下がり ハクサイは高止まり続きそう（テレビ朝日系（ANN））",
      "source": "Yahoo!ニュース",
      "url": "https://news.yahoo.co.jp/articles/95ea86f78211ca9be6a0bc4e947b0bf7427b8499",
-     "date": "2026-12-23"
+     "date": "2026-12-23",
+     "title_en": "Leafy vegetable prices split: lettuce and cabbage fall while Chinese cabbage looks set to stay high (TV Asahi/ANN)"
     },
     {
      "title": "出荷量増えてキャベツとレタス仕入れ価格60円値下がり キュウリは出荷が減り30円値上がり（テレビ愛知）",
      "source": "Yahoo!ニュース",
      "url": "https://news.yahoo.co.jp/articles/67ad1c53080061d5017a30a41963e9bd305c255c",
-     "date": "2026-12-18"
+     "date": "2026-12-18",
+     "title_en": "Cabbage and lettuce purchase prices down ¥60 as shipments grow; cucumbers up ¥30 as shipments fall (TV Aichi)"
     },
     {
      "title": "年末の野菜価格に明暗 レタス・ネギ平年並み キャベツ1キロ100円割れも「鍋物需要」ハクサイ再値上がりへ 新潟市場",
      "source": "TBS NEWS DIG",
      "url": "https://newsdig.tbs.co.jp/articles/-/3151450",
-     "date": "2026-12-11"
+     "date": "2026-12-11",
+     "title_en": "Year-end vegetable prices diverge at Niigata market: lettuce and negi at normal levels, cabbage below ¥100 per kg, Chinese cabbage set to rise again on hot-pot demand"
     },
     {
      "title": "レタス・キャベツ・ブロッコリーがそろって値下げ 暖かい日が続き出荷量増加",
      "source": "愛知のニュース",
      "url": "https://news.tv-aichi.co.jp/single.php?id=10777",
-     "date": "2026-12-11"
+     "date": "2026-12-11",
+     "title_en": "Lettuce, cabbage and broccoli all get cheaper as warm days continue and shipments increase"
     }
    ],
    "official": [
@@ -142,8 +160,8 @@
      "url": "https://www.maff.go.jp/j/seisan/ryutu/yasai/"
     }
    ],
-   "summary_ja": null,
-   "summary_en": null
+   "summary_ja": "9月の長雨で遅れていた生育が暖かい天候で回復し、出荷が増えてキャベツの価格が下がったと報じられています[2][4]。12月には卸値が平年を下回っているとも伝えられています[1]。",
+   "summary_en": "Reports say growth delayed by September's long rains recovered in warm weather, and larger shipments brought cabbage prices down [2][4]. Wholesale prices were also reported below normal in December [1]."
   },
   "spinach": {
    "mom": -22.7,
@@ -167,25 +185,30 @@
      "title": "価格安のトマト、ToBRFVによる入荷減で値上がりの可能性も（韓国）",
      "source": "独立行政法人 農畜産業振興機構",
      "url": "https://www.alic.go.jp/chosa-c/joho01_004475.html",
-     "date": "2026-12-22"
+     "date": "2026-12-22",
+     "title_en": "Cheap tomatoes may rise as ToBRFV cuts arrivals (South Korea)"
     },
     {
      "title": "トマトケチャップ、27年3月に値上げ 58品目を5～15％ キッコーマン",
      "source": "産経ニュース",
      "url": "https://www.sankei.com/article/20261124-NWE2FZVYQVIGBKOXZUARRFGQV4/",
-     "date": "2026-11-24"
+     "date": "2026-11-24",
+     "title_en": "Kikkoman to raise prices of 58 tomato ketchup and other items by 5–15% in March 2027",
+     "hide": true
     },
     {
      "title": "トマト軟調で３割安 気温低下で需要下火 中旬まで弱含み",
      "source": "日本農業新聞",
      "url": "https://www.agrinews.co.jp/economy/index/417794",
-     "date": "2026-11-10"
+     "date": "2026-11-10",
+     "title_en": "Tomatoes weak at 30% below normal as cooler weather dampens demand; soft until mid-month"
     },
     {
      "title": "トマト１割安 入荷不安定見越し売り込み消極的",
      "source": "日本農業新聞",
      "url": "https://www.agrinews.co.jp/economy/index/410809",
-     "date": "2026-10-06"
+     "date": "2026-10-06",
+     "title_en": "Tomatoes 10% cheaper; sellers hold back as unstable arrivals expected"
     }
    ],
    "official": [
@@ -195,8 +218,8 @@
      "url": "https://www.maff.go.jp/j/seisan/ryutu/yasai/"
     }
    ],
-   "summary_ja": null,
-   "summary_en": null
+   "summary_ja": "気温の低下で需要が落ち、11月のトマトは平年より3割ほど安いと報じられています[3]。前年の11月は記録的な高値だったとも伝えられています[3]。",
+   "summary_en": "Reports say cooler weather dampened demand, leaving tomatoes about 30% below normal in November [3]. Prices a year earlier, in November, were reported to be at a record high [3]."
   },
   "toothpaste": {
    "mom": null,
@@ -206,18 +229,20 @@
      "title": "〈値上げとの攻防〉日焼け止め､歯磨き､ペット用品…なぜ花王とライオン､ユニ･チャームは逆風下で成長できるのか",
      "source": "東洋経済オンライン",
      "url": "https://toyokeizai.net/articles/-/963078?display=b",
-     "date": "2026-11-04"
+     "date": "2026-11-04",
+     "title_en": "[Battling price rises] Sunscreen, toothpaste, pet supplies… why Kao, Lion and Unicharm can grow against headwinds"
     },
     {
      "title": "ライオン株が6年ぶり高値 「2000円歯磨き粉」で収益ピカピカに",
      "source": "日本経済新聞",
      "url": "https://www.nikkei.com/prime/veritas/article/DGXZQOUB097LF0Z01C26A2000000",
-     "date": "2026-12-11"
+     "date": "2026-12-11",
+     "title_en": "Lion shares hit a six-year high as '¥2,000 toothpaste' makes profits sparkle"
     }
    ],
    "official": [],
-   "summary_ja": null,
-   "summary_en": null
+   "summary_ja": "ライオンの2000円前後の高価格な歯磨き粉の販売が好調と報じられています[2]。値上げが続く中でも日用品メーカーが成長しているとの報道もあります[1]。",
+   "summary_en": "Reports point to strong sales of Lion's premium toothpaste priced around ¥2,000 [2], and to household goods makers growing despite price rises [1]. They don't say directly why shelf prices rose."
   },
   "rice": {
    "mom": null,
@@ -227,30 +252,34 @@
      "title": "コメ価格、下落予測で先安観一服 １０月指数、長雨で収穫量不安",
      "source": "山陽新聞",
      "url": "https://www.sanyonews.jp/article/2017871?kw=%E3%81%A7%E3%81%A8",
-     "date": "2026-12-26"
+     "date": "2026-12-26",
+     "title_en": "Rice price outlook: expectations of further declines ease as the October index shows harvest worries from long rains"
     },
     {
      "title": "今年最後のコメ価格発表 5キロあたり平均小売価格は年始より1689円安の2727円",
      "source": "TBS NEWS DIG",
      "url": "https://newsdig.tbs.co.jp/articles/-/3185422",
-     "date": "2026-12-25"
+     "date": "2026-12-25",
+     "title_en": "Last rice price report of the year: average retail price ¥2,727 per 5 kg, ¥1,689 lower than at the start of the year"
     },
     {
      "title": "１１月のコメ在庫、過去最大 スーパー価格、２週ぶり下落―農水省",
      "source": "時事ドットコム",
      "url": "https://www.jiji.com/jc/article?k=2026122500817&g=eco",
-     "date": "2026-12-25"
+     "date": "2026-12-25",
+     "title_en": "November rice stocks at a record high; supermarket prices fall for the first time in two weeks: MAFF"
     },
     {
      "title": "【図解】11月のコメ在庫、過去最大＝スーパー価格、2週ぶり下落―農水省（時事通信）",
      "source": "Yahoo!ニュース",
      "url": "https://news.yahoo.co.jp/articles/924ea2a8a62871e705c936319216ecc06d20e1d2",
-     "date": "2026-12-25"
+     "date": "2026-12-25",
+     "title_en": "[Chart] November rice stocks at a record high; supermarket prices fall for the first time in two weeks: MAFF (Jiji)"
     }
    ],
    "official": [],
-   "summary_ja": null,
-   "summary_en": null
+   "summary_ja": "11月末の民間在庫が過去最大となり需給が緩んでいると報じられ[3][4]、コメの平均小売価格は年始より約1700円安い5キロ2727円と伝えられています[2]。",
+   "summary_en": "Reports point to record private rice stocks at the end of November and a loosening of supply and demand [3][4], with the average retail price at ¥2,727 per 5 kg, about ¥1,700 below the start of the year [2]."
   },
   "onion": {
    "mom": null,
@@ -260,13 +289,15 @@
      "title": "12月の野菜価格はどうなる？ たまねぎは豊作 はくさいは長雨の影響を受ける（Sunny Spot）",
      "source": "グノシー",
      "url": "https://gunosy.com/articles/lcGJ0",
-     "date": "2026-12-02"
+     "date": "2026-12-02",
+     "title_en": "What will vegetable prices be in December? Onions have a bumper crop; Chinese cabbage hit by long rains (Sunny Spot)"
     },
     {
      "title": "高いのは葉物だけ？だいこん・にんじん・たまねぎは平年並みで3種1061円（LIMO）",
      "source": "Yahoo!ニュース",
      "url": "https://news.yahoo.co.jp/articles/06d606efb61cab05be8d70486980144182ca4eb5",
-     "date": "2026-10-21"
+     "date": "2026-10-21",
+     "title_en": "Only leafy greens are expensive? Daikon, carrots and onions at normal prices, ¥1,061 for the three (LIMO)"
     }
    ],
    "official": [
@@ -276,8 +307,13 @@
      "url": "https://www.maff.go.jp/j/seisan/ryutu/yasai/"
     }
    ],
-   "summary_ja": null,
-   "summary_en": null
+   "summary_ja": "たまねぎは豊作と報じられています[1]。10月時点では平年並みの価格とされていました[2]。",
+   "summary_en": "Reports point to a bumper onion crop [1]. In October, onions were reported at around normal prices [2]."
   }
+ },
+ "explained": {
+  "month": "2026-11",
+  "by": "monthly explainer",
+  "date": "2026-12-27"
  }
 }
