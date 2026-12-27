@@ -8,55 +8,55 @@
    "score": -2,
    "verdict_ja": "平年を下回って推移",
    "reason_ja": "主産地において、9月の長雨の影響で播種作業に遅れがみられたものの、10月以降の好天により生育は順調に推移している。播種作業が遅れた分の出荷と、従来の作付けの出荷が重なるため、1月の出荷数量は平年を上回り、価格は平年を下回って推移する見込み。",
-   "reason_en": null
+   "reason_en": "In the main growing areas, sowing was delayed by September's long rains, but growth has gone well with fine weather since October. Shipments from the delayed sowings will overlap with the usual crop, so January shipments are expected to be above normal and prices below normal."
   },
   "carrot": {
    "score": 1.0,
    "verdict_ja": "やや平年を上回って推移",
    "reason_ja": "千葉県産は8月の豪雨や9月の台風に伴う播種の遅れや播き直しに加え、12月に曇天が続いた影響により肥大の鈍化がみられ、細物傾向にある。1月の出荷数量は平年を下回り、価格はやや平年を上回って推移する見込み。",
-   "reason_en": null
+   "reason_en": "In Chiba, sowing was delayed or redone after August's heavy rain and September's typhoon, and cloudy weather through December has slowed sizing, so roots tend to be thin. January shipments are expected to be below normal and prices slightly above normal."
   },
   "cabbage": {
    "score": -2,
    "verdict_ja": "平年を下回って推移",
    "reason_ja": "主産地において、9月の長雨以降に定植されたものの出荷に移る。愛知県産は、気温がやや高く推移したことから生育が前進し、大玉傾向となっている。千葉県産・神奈川県産も、10月以降適度な降雨と気温の上昇があったことから、生育が順調に推移している。全体として、1月の出荷数量は平年を上回り、価格は平年を下回って推移する見込み。",
-   "reason_en": null
+   "reason_en": "Main growing areas move on to crops planted after September's long rains. In Aichi, slightly warm temperatures have sped up growth and heads tend to be large. In Chiba and Kanagawa, moderate rain and rising temperatures since October have kept growth on track. Overall, January shipments are expected to be above normal and prices below normal."
   },
   "spinach": {
    "score": 0,
    "verdict_ja": "平年並みで推移",
    "reason_ja": "主産地の生育は概ね順調であり、1月の出荷数量・価格は平年並みで推移する見込み。",
-   "reason_en": null
+   "reason_en": "Growth in the main growing areas is mostly on track, so January shipments and prices are expected to be normal."
   },
   "negi": {
    "score": 0,
    "verdict_ja": "平年並みで推移",
    "reason_ja": "千葉県産は9月の長雨やその後の日照不足の影響で細物傾向となっている。茨城県産・埼玉県産・群馬県産は夏に極端な高温がなかったことから、生育は順調に推移し、平年並みの出荷を見込んでいる。全体として、1月の出荷数量・価格は平年並みで推移する見込み。",
-   "reason_en": null
+   "reason_en": "In Chiba, September's long rains and the low sunshine that followed have left stalks thin. In Ibaraki, Saitama and Gunma, there was no extreme summer heat, so growth has gone well and normal shipments are expected. Overall, January shipments and prices are expected to be normal."
   },
   "cucumber": {
    "score": 1.5,
    "verdict_ja": "1月前半: 平年を上回って推移 / 1月後半: やや平年を上回って推移",
    "reason_ja": "12月に曇天が続いた影響により、主産地において着果数の減少や果実肥大の遅れがみられる。12月後半から1月上旬にかけて好天が見込まれ、生育状況も徐々に回復することが見込まれる。全体として、1月前半の出荷数量は平年を下回り、価格は平年を上回って推移し、1月後半の出荷数量はやや平年を下回り、価格はやや平年を上回って推移する見込み。",
-   "reason_en": null
+   "reason_en": "Cloudy weather through December has reduced fruit set and slowed fruit growth in the main growing areas. Fine weather is expected from late December into early January, and growth should gradually recover. Overall, early January shipments are expected to be below normal and prices above normal, and late January shipments slightly below normal and prices slightly above normal."
   },
   "tomato": {
    "score": 1.0,
    "verdict_ja": "やや平年を上回って推移",
    "reason_ja": "主産地において、12月に気温が高かった影響により着色が進みやや前進傾向にある。また、湿度が高かった影響により病害の発生、品質低下がみられる。全体として、1月の出荷数量は平年を下回り、価格はやや平年を上回って推移する見込み。",
-   "reason_en": null
+   "reason_en": "In the main growing areas, high December temperatures sped up ripening, putting shipments slightly ahead of schedule. High humidity has also caused disease and lower quality. Overall, January shipments are expected to be below normal and prices slightly above normal."
   },
   "potato": {
    "score": -2,
    "verdict_ja": "平年を下回って推移",
    "reason_ja": "北海道産中心の出荷。北海道産は収穫が終了し、貯蔵したばれいしょの出荷を行う。九州産の生育は概ね順調であるが、長崎県産は、12月の降雨により収穫作業が遅れたため、1月の出荷数量が増える見込み。全体として、1月の出荷数量は平年を上回り、価格は平年を下回って推移する見込み。",
-   "reason_en": null
+   "reason_en": "Mainly from Hokkaido, where the harvest is over and stored potatoes are being shipped. Growth in Kyushu is mostly on track, but in Nagasaki December rain delayed harvesting, so January shipments will increase. Overall, January shipments are expected to be above normal and prices below normal."
   },
   "onion": {
    "score": -2,
    "verdict_ja": "平年を下回って推移",
    "reason_ja": "北海道産中心の出荷。静岡県産の出荷も始まる。北海道産は収穫が終了し、貯蔵したたまねぎの出荷を行う。静岡県産は生育は概ね順調に進んでいる。北海道産の豊作傾向により1月の出荷数量は平年を上回り、価格は平年を下回って推移する見込み。",
-   "reason_en": null
+   "reason_en": "Mainly from Hokkaido, with Shizuoka shipments also starting. Hokkaido's harvest is over and stored onions are being shipped; growth in Shizuoka is mostly on track. With Hokkaido's good crop, January shipments are expected to be above normal and prices below normal."
   }
  },
  "track_record": {
